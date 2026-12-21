@@ -1199,7 +1199,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
 
 def main() -> None:
-    port = int(os.environ.get("PORT", "5000"))
+    port = int(os.environ.get("PORT", "8000"))
     host = os.environ.get("HOST", "0.0.0.0")
     server = ThreadingHTTPServer((host, port), DashboardHandler)
     print(f"SentinelAI dashboard running at http://{host}:{port}")
